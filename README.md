@@ -14,6 +14,10 @@ cd elegant-jewels
 Install dependencies:
 
 bash
-Copy code
+Copy code 
+
 npm install
+
+npm run dev 
+
 Start the development server
