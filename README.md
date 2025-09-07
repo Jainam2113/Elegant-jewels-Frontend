@@ -7,8 +7,10 @@ A React + Vite project.
 Clone the repository:
 
 
-git clone 
+git clone
+ 
 cd elegant-jewels
+
 Install dependencies:
 
 bash
