@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Montserrat', sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: 'Montserrat', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-custom-light-red text-white font-bold py-3 px-8 rounded-none hover:bg-custom-accent-red transition-colors;
+  }
+
+  .btn-secondary {
+    @apply border border-custom-light-red text-custom-light-red font-bold py-3 px-8 rounded-none hover:bg-custom-light-red hover:text-white transition-colors;
+  }
+
+  .rating-star {
+    @apply w-3 h-3 bg-yellow-400;
+  }
+
+  .product-card {
+    @apply bg-white shadow-sm hover:shadow-lg transition-shadow;
+  }
+
+  .breadcrumb-arrow {
+    @apply w-4 h-4 text-custom-light-gray;
+  }
+}
